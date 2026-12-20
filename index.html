@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI Email Assistant is a Windows desktop application that helps you organize Gmail, review AI-generated summaries and drafts, and track reminders.">
+<title>AI Email Assistant</title>
+<style>
+:root { color-scheme:light; --ink:#142238; --muted:#53647a; --accent:#2159b9; --line:#dce4ef; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); line-height:1.65; background:#f5f8fc; }
+.wrap { width:min(100% - 40px,1000px); margin:auto; }
+header { padding:24px 0; border-bottom:1px solid var(--line); background:white; }
+.brand { display:flex; align-items:center; gap:12px; font-weight:750; letter-spacing:-.025em; }
+.mark { background:var(--accent); color:white; border-radius:10px; display:grid; place-items:center; width:38px; height:38px; font-size:22px; }
+.hero { padding:76px 0 52px; max-width:760px; }
+h1 { font-size:clamp(2.3rem,6vw,4.15rem); letter-spacing:-.055em; line-height:1.12; margin:0 0 24px; }
+.lead { font-size:1.18rem; color:var(--muted); margin:0 0 24px; }
+.status { color:#144b9a; background:#e7efff; border-radius:8px; display:inline-block; padding:7px 12px; font-size:.9rem; font-weight:650; }
+h2 { font-size:1.6rem; letter-spacing:-.025em; margin:0 0 20px; }
+.grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+article { background:white; border:1px solid var(--line); border-radius:14px; padding:25px; }
+article h3 { margin:0 0 8px; font-size:1.05rem; }
+article p { margin:0; color:var(--muted); }
+.info { border-top:1px solid var(--line); margin-top:38px; padding:32px 0; max-width:780px; }
+footer { border-top:1px solid var(--line); color:var(--muted); padding:24px 0; font-size:.9rem; background:white; }
+a { color:var(--accent); }
+a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+@media(max-width:700px) { .grid { grid-template-columns:1fr; } .hero { padding:48px 0 35px; } }
+</style>
+</head>
+<body>
+<header><div class="wrap brand"><span class="mark" aria-hidden="true">✉</span><span>AI Email Assistant</span></div></header>
+<main class="wrap">
+<section class="hero">
+<h1>Manage your Gmail with less manual work.</h1>
+<p class="lead">AI Email Assistant is a Windows desktop application designed to help you review incoming emails, organize important messages, prepare draft replies and track reminders.</p>
+<span class="status">Currently in testing — public download not available</span>
+</section>
+<section aria-labelledby="features">
+<h2 id="features">What the application does</h2>
+<div class="grid">
+<article><h3>Gmail account integration</h3><p>Connect authorized Gmail accounts using Google OAuth and review email activity.</p></article>
+<article><h3>AI-powered analysis</h3><p>Uses the Gemini API to help summarize and classify messages and prepare suggested replies.</p></article>
+<article><h3>Reminders and history</h3><p>Track email-related tasks and review application history from your Windows desktop.</p></article>
+</div>
+</section>
+<section class="info">
+<h2>Availability and privacy</h2>
+<p>The application is under development and currently limited to testing. Its privacy policy and terms of service are being prepared for review before public distribution. This website is informational and does not ask for Gmail access, passwords or API keys.</p>
+<p>AI Email Assistant is an independently developed application and is not an official Google product.</p>
+</section>
+</main>
+<footer><div class="wrap">AI Email Assistant · Project information</div></footer>
+</body>
+</html>
